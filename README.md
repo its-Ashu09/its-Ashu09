@@ -160,7 +160,6 @@ I am a Computer Science and Engineering undergraduate at **IIIT Ranchi** (2024â€
 ## What I'm Currently Working On
 
 - **Agentic AI & LangGraph:** Designing stateful, multi-step AI workflows with reliable tool-calling and structured outputs.
-- **Adaptive DSA Mock Test Platform:** Building a personalized practice platform (`Python`, `FastAPI`, `PostgreSQL`, `LLM`) that adapts mock tests to individual weak areas.
 - **Scalable Backend Engineering:** Deepening expertise in asynchronous architectures, caching (`Redis`), containerization (`Docker`), and **Go** backend development.
 - **System Design:** Studying distributed systems, database internals, and high-availability architectural patterns.
 
